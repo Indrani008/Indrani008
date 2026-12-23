@@ -54,4 +54,8 @@ I specialise in frontend engineering, full-stack development, AWS serverless arc
 - **LinkedIn:** [Indrani Dutta](https://www.linkedin.com/in/indrani-dutta-18424819b)
 - **GitHub:** [Indrani008](https://github.com/Indrani008)
 
+## 📄 Resume
+
+[View My Resume (PDF)](./Indrani_Dutta_Resume.pdf)
+
 Always interested in connecting with engineering professionals, exploring challenging opportunities, and building impactful technology.
